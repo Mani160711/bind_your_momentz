@@ -1,0 +1,11 @@
+.env*
+.venv
+.neon
+node_modules
+package*.json
+neon.ts
+tests
+scripts
+alembic
+**/__pycache__
+*.pyc
